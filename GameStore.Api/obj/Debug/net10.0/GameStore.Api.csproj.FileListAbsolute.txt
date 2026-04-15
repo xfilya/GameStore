@@ -26,3 +26,4 @@ D:\Repos\GameStore\GameStore.Api\obj\Debug\net10.0\refint\GameStore.Api.dll
 D:\Repos\GameStore\GameStore.Api\obj\Debug\net10.0\GameStore.Api.pdb
 D:\Repos\GameStore\GameStore.Api\obj\Debug\net10.0\GameStore.Api.genruntimeconfig.cache
 D:\Repos\GameStore\GameStore.Api\obj\Debug\net10.0\ref\GameStore.Api.dll
+D:\Repos\GameStore\GameStore.Api\obj\Debug\net10.0\GameStore.Api.sourcelink.json

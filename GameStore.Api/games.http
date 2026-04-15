@@ -1,0 +1,29 @@
+GET http://localhost:5238/games
+
+###
+GET http://localhost:5238/games/3
+
+###
+POST http://localhost:5238/games
+Content-Type: application/json
+
+{
+  "title": "ASDFASDFASDFASDFASDFASDFASDF",
+  "genre": "Action-adventure TEST",
+  "price": 59.99,
+  "releaseDate": "2017-03-03"
+}
+
+###
+PUT http://localhost:5238/games/1
+Content-Type: application/json
+
+{
+  "title": "The Legend of Zelda: TEST UPD",
+  "genre": "Action-adventure TEST UPD",
+  "price": 49.99,
+  "releaseDate": "2017-03-03"
+}
+
+###
+DELETE http://localhost:5238/games/1
